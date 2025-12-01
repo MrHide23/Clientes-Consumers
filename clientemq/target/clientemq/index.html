@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Subir Archivo para Procesar</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f4f4f4; }
+        .container { padding: 2em; background: white; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        input[type="file"] { margin-bottom: 1em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Procesador de Archivos Asíncrono</h2>
+        <p>Sube un archivo JPG o PDF para generar un thumbnail.</p>
+        <form action="upload" method="POST" enctype="multipart/form-data">
+            <input type="file" name="fileUpload" required accept="image/jpeg,application/pdf">
+            <br>
+            <input type="submit" value="Subir y Procesar">
+        </form>
+    </div>
+</body>
+</html>
