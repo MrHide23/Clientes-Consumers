@@ -1,4 +1,6 @@
-test
-texRabbit
-clientemq/target/*
-consumer*/target/*
+test/
+texRabbit/
+clientemq/target/
+consumer*/target/
+*.zip
+*.stackdump

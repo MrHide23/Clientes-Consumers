@@ -1,6 +1,0 @@
-\babel@toc {spanish}{}\relax 
-\contentsline {section}{\numberline {1}Serverlets}{2}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Cliente}{2}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Consumers}{2}{subsection.1.2}%
-\contentsline {subsubsection}{\numberline {1.2.1}Opción de Visualización Resultado Procesamiento 1: Cola secundaria RabbitMQ}{3}{subsubsection.1.2.1}%
-\contentsline {subsubsection}{\numberline {1.2.2}Opción de Visualización Resultado Procesamiento 2: API REST FULL Service }{3}{subsubsection.1.2.2}%
